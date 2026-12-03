@@ -2,7 +2,7 @@
 Aplikasi desktop sistem informasi pemesanan lapangan futsal berbasis Java Swing dan MySQL (JDBC) yang dirancang untuk mempermudah proses pengelolaan data lapangan, pemesanan jadwal, serta pembayaran melalui sistem DP maupun pelunasan. Aplikasi ini menerapkan empat pilar utama Pemrograman Berorientasi Objek (PBO), yaitu Encapsulation, Inheritance, Polymorphism, dan Abstraction, serta menggunakan pola desain DAO (Data Access Object) untuk mengelola akses data ke database.
 
 # Identitas Kelompok
-Kelas :3C 
+Kelas :3C
 Kelompok : 01 
 Anggota :
 1. Muhammad Dafa Anggara Putra (2510631250012) 
