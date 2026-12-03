@@ -1,5 +1,13 @@
 # KICKOFF - Booking Futsal (VS Code)
 
+# Identitas Kelompok
+Kelas :3C 
+Kelompok :Kelompok 01 
+Anggota :
+1. Muhammad Dafa Anggara Putra (2510631250012) 
+2. Wulan Ramadhani (2510631250045)
+3. Tema Proyek :Sistem Booking Lapangan Olahraga
+
 ## Teknologi
 - Java 17+
 - Swing
