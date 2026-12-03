@@ -3,7 +3,7 @@ Aplikasi desktop sistem informasi pemesanan lapangan futsal berbasis Java Swing 
 
 # Identitas Kelompok
 Kelas :3C
-Kelompok : 01 
+Kelompok : 06 
 Anggota :
 1. Muhammad Dafa Anggara Putra (2510631250012) 
 2. Sarah Putri Aqillah (2510631250045)
